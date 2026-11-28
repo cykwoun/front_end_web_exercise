@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="1000dex — custom decks for loud rooms, late nights, and impossible graphics." />
+    <meta name="theme-color" content="#f1f0e8" />
+    <title>1000dex — Custom Sound Decks</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#shop">Skip to decks</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="#shop" aria-label="1000dex home">1000<span>dex</span></a>
+      <p>Custom sound decks / 3 available</p>
+      <nav aria-label="Shop navigation">
+        <button class="text-button" type="button" data-cart-toggle aria-controls="cart-drawer">
+          Cart (<span data-cart-count>0</span>)
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="catalog" id="shop" aria-labelledby="shop-title">
+        <div class="section-heading">
+          <h1 id="shop-title">Available decks</h1>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+    </main>
+
+    <cart-drawer id="cart-drawer"></cart-drawer>
+    <div class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>
